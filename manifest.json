@@ -1,0 +1,79 @@
+{
+  "schema_version": 2,
+  "id": "survivors",
+  "name": "Grove Survivors",
+  "description": "Procedural 3D voxel roguelite built with Three.js: auto-fire weapons, XP gems, Garlic & Lightning upgrades, and boss fights.",
+  "version": "1.0.0",
+  "sdk_version": "^1.0.0",
+  "author": {
+    "name": "Stan",
+    "url": "https://github.com/Stan-btw"
+  },
+  "repository": "https://github.com/Stan-btw/grove-ext-survivors",
+  "category": "games",
+  "icon": {
+    "lucide": "Gamepad2",
+    "sfSymbol": "flame",
+    "emoji": "🦇"
+  },
+  "runtime": "host-esm",
+  "entry": "dist/entry.js",
+  "keywords": [
+    "game",
+    "survivors",
+    "vampire",
+    "roguelite",
+    "horde",
+    "voxel",
+    "three"
+  ],
+  "capabilities": [
+    "spawn_windows",
+    "dashboard_tab"
+  ],
+  "dashboard": {
+    "section": "games",
+    "label": "Grove Survivors",
+    "order": 20,
+    "embedded": true,
+    "popoutWindowId": "survivors"
+  },
+  "launcher": {
+    "commands": [
+      {
+        "id": "open-survivors",
+        "title": "Grove Survivors",
+        "subtitle": "3D voxel diorama roguelite horde survival game (60 FPS)",
+        "keywords": [
+          "game",
+          "survivors",
+          "vampire",
+          "roguelite",
+          "horde",
+          "voxel",
+          "three"
+        ],
+        "icon": {
+          "emoji": "🦇"
+        },
+        "action": {
+          "type": "open_window",
+          "windowId": "survivors"
+        }
+      }
+    ]
+  },
+  "windows": [
+    {
+      "id": "survivors",
+      "label": "Grove Survivors",
+      "width": 1120,
+      "height": 740,
+      "singleInstance": true,
+      "glassTone": "dark"
+    }
+  ],
+  "backend": {
+    "type": "none"
+  }
+}
