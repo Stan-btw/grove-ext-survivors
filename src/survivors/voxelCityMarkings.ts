@@ -68,6 +68,7 @@ export function buildJapaneseRoadsAndMarkings(
   getMat: GetMatFn
 ): void {
   const S = layout.halfSize * 2;
+  if (!layout.plan) return;
   const { avenuesX, avenuesZ, alleys } = layout.plan;
 
   const stripeMat = getMat(0xcfd8e6);

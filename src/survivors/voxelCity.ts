@@ -51,6 +51,11 @@ export interface VoxelCityLayout {
   railY: number | null;
   streetLamps: StreetLampRecord[];
   getGroundY: (x: number, z: number) => number;
+  plan?: {
+    avenuesX: { pos: number; width: number; isPrimary?: boolean }[];
+    avenuesZ: { pos: number; width: number; isPrimary?: boolean }[];
+    alleys: { horiz: boolean; length: number; width: number; cx: number; cz: number }[];
+  };
 }
 
 export interface BuiltVoxelCity {
